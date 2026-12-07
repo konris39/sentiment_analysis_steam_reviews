@@ -1,0 +1,27 @@
+{
+  "source": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/",
+  "collected_at": "2026-12-05T14:12:50.801298+00:00",
+  "language": "english",
+  "per_class_per_game": 400,
+  "rows": 5600,
+  "training_games": {
+    "292030": "The Witcher 3",
+    "377160": "Fallout 4",
+    "275850": "No Man's Sky",
+    "413150": "Stardew Valley",
+    "1145360": "Hades",
+    "105600": "Terraria"
+  },
+  "holdout_games": {
+    "1086940": "Baldur's Gate 3"
+  },
+  "labels": {
+    "0": "Steam: nie polecam",
+    "1": "Steam: polecam"
+  },
+  "filters": {
+    "sort": "recent",
+    "purchase_type": "all",
+    "min_characters": 30
+  }
+}

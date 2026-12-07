@@ -1,0 +1,143 @@
+{
+  "trained_at": "2026-12-05T14:12:54.659663+00:00",
+  "python_version": "3.12.3",
+  "sklearn_version": "1.9.1",
+  "source": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/",
+  "language": "english",
+  "algorithm": "TF-IDF (słowa i pary słów) + regresja logistyczna",
+  "random_state": 42,
+  "dataset_sha256": "9d3e2fcee43481eb6f3b87d65c1396d05446b0a5b7bbd648bb678be96f6b93fe",
+  "total_unique_reviews": 5600,
+  "train_count": 3840,
+  "train_classes": {
+    "0": 1920,
+    "1": 1920
+  },
+  "training_games": [
+    "Fallout 4",
+    "Hades",
+    "No Man's Sky",
+    "Stardew Valley",
+    "Terraria",
+    "The Witcher 3"
+  ],
+  "holdout_games": [
+    "Baldur's Gate 3"
+  ],
+  "vocabulary_size": 30016,
+  "test": {
+    "count": 960,
+    "accuracy": 0.8729166666666667,
+    "macro_f1": 0.8728968067927281,
+    "majority_baseline_accuracy": 0.5,
+    "confusion_matrix": [
+      [
+        425,
+        55
+      ],
+      [
+        67,
+        413
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.8638211382113821,
+        "recall": 0.8854166666666666,
+        "f1-score": 0.8744855967078189,
+        "support": 480.0
+      },
+      "positive": {
+        "precision": 0.8824786324786325,
+        "recall": 0.8604166666666667,
+        "f1-score": 0.8713080168776371,
+        "support": 480.0
+      },
+      "accuracy": 0.8729166666666667,
+      "macro avg": {
+        "precision": 0.8731498853450073,
+        "recall": 0.8729166666666667,
+        "f1-score": 0.8728968067927281,
+        "support": 960.0
+      },
+      "weighted avg": {
+        "precision": 0.8731498853450073,
+        "recall": 0.8729166666666667,
+        "f1-score": 0.872896806792728,
+        "support": 960.0
+      }
+    }
+  },
+  "holdout": {
+    "count": 800,
+    "accuracy": 0.8625,
+    "macro_f1": 0.8624578777250533,
+    "majority_baseline_accuracy": 0.5,
+    "confusion_matrix": [
+      [
+        352,
+        48
+      ],
+      [
+        62,
+        338
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.8502415458937198,
+        "recall": 0.88,
+        "f1-score": 0.8648648648648649,
+        "support": 400.0
+      },
+      "positive": {
+        "precision": 0.8756476683937824,
+        "recall": 0.845,
+        "f1-score": 0.8600508905852418,
+        "support": 400.0
+      },
+      "accuracy": 0.8625,
+      "macro avg": {
+        "precision": 0.8629446071437511,
+        "recall": 0.8625,
+        "f1-score": 0.8624578777250533,
+        "support": 800.0
+      },
+      "weighted avg": {
+        "precision": 0.8629446071437511,
+        "recall": 0.8625,
+        "f1-score": 0.8624578777250533,
+        "support": 800.0
+      }
+    }
+  },
+  "positive_features": [
+    "love",
+    "best",
+    "fun",
+    "great",
+    "amazing",
+    "good",
+    "the best",
+    "10 10",
+    "free",
+    "one of",
+    "peak",
+    "story"
+  ],
+  "negative_features": [
+    "not",
+    "boring",
+    "bugs",
+    "worst",
+    "no",
+    "cant",
+    "unplayable",
+    "shit",
+    "tried",
+    "too",
+    "sucks",
+    "don"
+  ],
+  "label_definition": "0 = autor nie poleca gry, 1 = autor poleca grę (voted_up ze Steam)"
+}
